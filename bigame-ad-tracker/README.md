@@ -12,4 +12,3 @@ Netlify > Add new site > Import from Git > pick this repo. Build command: empty.
 1. Scheduled task pushes the new `data.json` to branch `staging` (Netlify builds a branch preview URL).
 2. Analyst reviews the preview.
 3. Merge `staging` into `main` to publish.
-
